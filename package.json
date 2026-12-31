@@ -1,7 +1,7 @@
 {
-  "name": "paymish-node.js-sdk",
+  "name": "paymish-js-sdk",
   "version": "1.0.0",
-  "description": "Official Node.js SDK for Paymish API",
+  "description": "Official JavaScript SDK for Paymish API",
   "main": "index.js",
   "scripts": {
     "test": "jest",
@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/P-T-L/Paymish-Node.JS-SDK.git"
+    "url": "git+https://github.com/P-T-L/Paymish-Javascript-SDK-.git"
   },
   "keywords": [
     "paymish",
@@ -23,9 +23,9 @@
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/P-T-L/Paymish-Node.JS-SDK/issues"
+    "url": "https://github.com/P-T-L/Paymish-Javascript-SDK-/issues"
   },
-  "homepage": "https://github.com/P-T-L/Paymish-Node.JS-SDK#readme",
+  "homepage": "https://github.com/P-T-L/Paymish-Javascript-SDK-#readme",
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
