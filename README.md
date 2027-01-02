@@ -9,7 +9,7 @@ The official JavaScript SDK for the [Paymish](https://paymish.com) API, for serv
 ## Installation
 
 ```bash
-npm install github:P-T-L/Paymish-Javascript-SDK-
+npm install @paymishtech/js-sdk
 ```
 
 Needs Node.js 18 or newer. Run it on your server only: your secret key must never reach a browser or a mobile app.
@@ -19,7 +19,7 @@ Needs Node.js 18 or newer. Run it on your server only: your secret key must neve
 ## Quick Start
 
 ```javascript
-const Paymish = require("paymish-js-sdk");
+const Paymish = require("@paymishtech/js-sdk");
 const { PaymishError } = Paymish;
 
 const paymish = new Paymish({ secretKey: process.env.PAYMISH_SECRET_KEY });
@@ -2625,7 +2625,7 @@ const updatedAccount = await paymish.virtualAccounts.updateVirtualAccount(
 All API-level failures, non-JSON response errors, and request timeouts throw a `PaymishError`.
 
 ```javascript
-const Paymish = require("paymish-js-sdk");
+const Paymish = require("@paymishtech/js-sdk");
 const { PaymishError } = Paymish;
 
 try {
